@@ -1,586 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, minimal-ui"
-    />
-    <meta property="og:title" content="OSSPH Freefolio - Plain Template"/>
-    <meta property="og:description" content="100% FREE Professional Portfolio Templates - Plain Template"/>
-    <meta property="og:type" content="website" />
-    <meta
-        property="og:image"
-        content="https://freefolio.web.app/images/plain.png"
-    />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image:alt" content="OSSPH Freefolio">
-    <meta name="twitter:title" content="OSSPH Freefolio - Plain Template" />
-    <meta name="twitter:description" content="100% FREE Professional Portfolio Templates - Plain Template" />
-    <title>
-      Saul Topete
-    </title>
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-    <link rel="manifest" href="site.webmanifest">
-    <link
-      href="https://fonts.googleapis.com/css?family=Fjalla+One&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/@mdi/font@4.x/css/materialdesignicons.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/vuetify@2.x/dist/vuetify.min.css"
-      rel="stylesheet"
-    />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <style>
-      .v-application,
-      .v-application .body-1,
-      .v-application .body-2,
-      .v-application .caption,
-      .v-application .display-1,
-      .v-application .display-2,
-      .v-application .display-3,
-      .v-application .display-4,
-      .v-application .headline,
-      .v-application .overline,
-      .v-application .subtitle-1,
-      .v-application .subtitle-2,
-      .v-application .title {
-        font-family: 'Fjalla One', sans-serif !important;
-      }
-      :-webkit-any(article, aside, nav, section) h1 {
-        font-size: 2em;
-        margin-block-start: 0.67em;
-        margin-block-end: 0.67em;
-        margin-top: 0;
-        margin-bottom: 0;
-      }
-    </style>
-  </head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saul Topete · Data Professional</title>
+<meta name="description" content="Saul Topete, a data professional working across data engineering and data science. Projects in machine learning, data analysis and games.">
+<meta property="og:title" content="Saul Topete · Data Professional">
+<meta property="og:description" content="Projects in machine learning, data analysis and games.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saultopete.github.io/">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, quiet and airy: a gallery that lets the work speak
+   IDEA a white-walled exhibition: each project hangs as a framed piece with a wall label beneath
+   PICTURE the gallery grid itself, each project a generated one-ink artwork on its own colour field
+   COLOUR white wall, near-black ink, cobalt accent; six soft fields (cobalt, vermilion, ochre, rose, stone, sky)
+   TYPE Inter Tight 600 display + Inter text
+   LAYOUT laptop: modest title row with filters, then a 3-up grid; 720px: 2-up; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141518,#eeeff2);--mut:light-dark(#5b5f69,#a3a7b1);--line:light-dark(#e6e7ea,#2a2c31);--soft:light-dark(#f6f6f7,#1a1b1f);--acc:light-dark(#2340ff,#8d9bff);--acc-ink:light-dark(#fff,#0b0d1a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.c1{--f:light-dark(#e3e7ff,#1b2045);--i:light-dark(#2340ff,#8d9bff)}
+.c2{--f:light-dark(#ffe4dc,#3a1d16);--i:light-dark(#e2421d,#ff8a6b)}
+.c3{--f:light-dark(#fbefcb,#33290f);--i:light-dark(#a87300,#f0c25a)}
+.c4{--f:light-dark(#fde2ee,#3a1828);--i:light-dark(#cf2369,#ff86b6)}
+.c5{--f:light-dark(#ededee,#222327);--i:light-dark(#141518,#e7e8eb)}
+.c6{--f:light-dark(#dcf1fb,#0f2a36);--i:light-dark(#0b6fa4,#6cc6f0)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px max(5vw,16px)}
+.brand{font:600 18px/1 "Inter Tight",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.mark{width:28px;height:28px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:var(--acc-ink);font-size:14px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav ul a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--mut);font-weight:500}
+nav ul a:hover{color:var(--ink);background:var(--soft)}
+.head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-bottom:28px}
+.head h1{font-size:clamp(32px,4.6vw,52px)}
+.head p{margin:14px 0 0;color:var(--mut);font-size:17px;max-width:56ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.chip{font:500 15px/1 Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--mut)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sample{font-size:13px;color:var(--mut);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px) clamp(16px,2.4vw,32px);padding:0;margin:0;list-style:none}
+.card{all:unset;display:block;cursor:pointer;width:100%;border-radius:6px}
+.card:focus-visible{outline:3px solid var(--acc);outline-offset:6px}
+.frame{aspect-ratio:4/3;background:var(--f);border-radius:4px;overflow:hidden;position:relative}
+.frame svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .frame svg,.card:focus-visible .frame svg{transform:scale(1.04)}
+.label{padding-top:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+.label h3{font-size:20px;line-height:1.2}
+.label .yr{color:var(--mut);font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.label p{grid-column:1/-1;margin:4px 0 0;color:var(--mut);font-size:15px;line-height:1.5}
+.label .hi{grid-column:1/-1;margin-top:8px;font-size:14px;font-weight:500}
+.label .tools{grid-column:1/-1;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.label .kind{grid-column:1/-1;font-size:13px;color:var(--i);font-weight:600;margin-top:6px}
+.card[hidden]{display:none}
+.empty{color:var(--mut)}
+.about{background:var(--soft);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
+.portrait{aspect-ratio:4/5;border-radius:4px;overflow:hidden;position:relative;background:var(--f)}
+.portrait svg{position:absolute;inset:0;width:100%;height:100%}
+.portrait span{position:absolute;left:14px;bottom:12px;font-size:13px;color:var(--ink);background:var(--bg);padding:4px 10px;border-radius:999px}
+.about h2,.contact h2{font-size:clamp(30px,3.6vw,42px)}
+.about p{font-size:17px;max-width:62ch}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;border-top:1px solid var(--line);padding-top:24px}
+.cols h3{font-size:16px;margin-bottom:10px}
+.cols ul{list-style:none;padding:0;margin:0;display:grid;gap:6px;color:var(--mut)}
+.cols li b{color:var(--ink);font-weight:500}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
+.contact .intro p{color:var(--mut);font-size:17px}
+.note{border:1px dashed var(--mut);border-radius:8px;padding:12px 14px;font-size:14px;color:var(--mut);margin-top:20px}
+form{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+label .opt{color:var(--mut);font-weight:400}
+input,select,textarea{font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:8px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:150px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:var(--acc)}
+.btn{font:600 16px/1 Inter,sans-serif;min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--acc);color:var(--acc-ink);cursor:pointer;justify-self:start}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,.chip:focus-visible,.ghost:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.status{min-height:1.6em;margin:0;font-size:15px}
+.status.ok{color:var(--acc)}
+.status.err{color:light-dark(#c2261a,#ff8a7a)}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--ink)}
+dialog{border:0;padding:0;width:min(1040px,calc(100vw - 32px));max-height:calc(100dvh - 32px);border-radius:10px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+dialog::backdrop{background:color-mix(in srgb,#0b0c10 55%,transparent);backdrop-filter:blur(3px)}
+.dlg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.dlg .frame{aspect-ratio:auto;min-height:100%;border-radius:0}
+.dlg .body{padding:28px;display:flex;flex-direction:column;gap:14px;overflow:auto;max-height:calc(100dvh - 32px)}
+.dlg h2{font-size:clamp(28px,3vw,38px)}
+.dlg .lead{font-size:17px;margin:0}
+.dlg p{margin:0}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:4px 0;font-size:15px;border-top:1px solid var(--line);padding-top:14px}
+dt{color:var(--mut)}
+dd{margin:0}
+dd a{display:inline-block;margin-right:14px;color:var(--acc);font-weight:500}
+.tools{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}
+.tools li,.tools span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--f);color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.ghost{font:500 15px/1 Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ghost:hover{border-color:var(--mut)}
+.x{position:absolute;top:12px;left:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.head{grid-template-columns:1fr}.filters{justify-content:flex-start}}
+@media(max-width:760px){.dlg{grid-template-columns:1fr}.dlg .frame{aspect-ratio:16/10;min-height:0}.dlg .body{max-height:none}dialog{overflow:auto}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.about .wrap,.contact .wrap{grid-template-columns:1fr}.portrait{aspect-ratio:16/10}.row{grid-template-columns:1fr}.cols{grid-template-columns:1fr}nav ul a{padding:10px 8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frame svg{transition:none}.card:hover .frame svg{transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">S</span>Saul Topete</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
 
-  <body>
-    <div id="app">
-      <div
-        data-app="true"
-        class="v-application v-application--is-ltr theme--light"
-        id="app"
-      >
-        <div class="v-application--wrap">
-          <nav>
-            <header
-              class="v-sheet theme--light v-toolbar v-app-bar v-app-bar--elevate-on-scroll v-app-bar--fixed v-app-bar--hide-shadow white"
-              data-booted="true"
-              style="
-                margin-top: 0px;
-                transform: translateY(0px);
-                left: 0px;
-                right: 0px;
-              "
-            >
-              <div class="v-toolbar__content justify-center flex-wrap">
-                <a
-                  href="#education"
-                  class="ma-1 v-btn v-btn--outlined v-btn--text theme--light v-size--large"
-                  ><span class="v-btn__content">Education</span></a
-                >
-                <a
-                  href="#projects"
-                  class="ma-1 v-btn v-btn--outlined v-btn--text theme--light v-size--large"
-                  ><span class="v-btn__content">Projects</span></a
-                >
-                <a
-                  href="#skills"
-                  class="ma-1 v-btn v-btn--outlined v-btn--text theme--light v-size--large"
-                  ><span class="v-btn__content">Skills</span></a
-                >
-                                <a
-                  href="#hobbies"
-                  class="ma-1 v-btn v-btn--outlined v-btn--text theme--light v-size--large"
-                  ><span class="v-btn__content">Hobbies</span></a
-                >
-                <a
-                  href="#contact"
-                  class="ma-1 v-btn v-btn--outlined v-btn--text theme--light v-size--large"
-                  ><span class="v-btn__content">Contact</span></a
-                >
-              </div>
-            </header>
-            <!---->
-          </nav>
-          <header class="container fill-height" style="min-height: 100vh">
-            <div class="row align-center justify-center">
-              <div class="text-center col-md-10 col-12">
-                <h1 class="display-4" data-aos="fade-up">Saul Topete</h1>
-                <h2 data-aos="fade-up">Data Analyst, Engineer, and Scientist</h2>
-              </div>
-              <div class="text-center col-md-5 col-12" data-aos="fade-up">
-                <p>
-                  Hello! My name is Saul Topete and I am a Data Analyst, Engineer, and Scientist. I have received my B.A. in Data Science at the 
-                  University of California, Berkeley (c/o 2024) and will be pursuing my M.S. in Computer Science at the Georgia Institute of Technology (c/o 2028). 
-                  I have experience in data analytics, data science, data engineering, and software engineering. 
-                  I am passionate about using data to solve problems and make informed decisions, both my technical and soft skills to help me achieve this goal.
-              </div>
-            </div>
-          </header>
-          <main>
-
-            
-          <section>
-              <div
-                class="container fill-height"
-                id="education"
-                style="height: auto; min-height: 100vh"
-              >
-                <div class="row justify-center">
-                  <div class="text-center col-md-10 col-12">
-                    <h1 data-aos="fade-up">Education</h1>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-
-                      <div class="v-card__text">
-                        <h2>University of California, Berkeley</h2>
-                        <br />
-                        <p>
-                          B.A. Data Science (c/o 2024)
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-
-                      <div class="v-card__text">
-                        <h2>Georgia Institute of Technology
-                        </h2>
-                        <br />
-                        <p>
-                          M.S. Computer Science (c/o 2028)
-                        </p>
-                      </div>
-
-                      
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section>
-              <div
-                class="container fill-height"
-                id="projects"
-                style="height: auto; min-height: 100vh"
-              >
-
-                <div class="row justify-center">
-                  <div class="text-center col-md-10 col-12">
-                    <h1 data-aos="fade-up">Projects</h1>
-                  </div>
-
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <a
-                      tabindex="0"
-                      href="https://github.com/SaulTopete"
-                      target="_blank"
-                      class="v-card v-card--hover v-card--link v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                      ><div class="v-card__text">
-                        <h2>Sigma Foods Data Consolidation & Visualization</h2>
-                        <br />
-                        <p>
-                          Tasked with consolidating 10+ sources of data into single source and automating data pipelines for forecasting 
-                          and data visualization for account executives and company executives. In addition with data governance for US West Region of company.
-                          Utilized Python, Apache Airflow, Snowflake, Docker, to create and automate data pipelines to ensure data accuracy, consistency, and reliability. Created dashboards in PowerBI to provide insights and 
-                          forecasting for account executives and company executives.
-                        </p>
-                      </div>
-                      </a
-                    >
-                  </div>
-
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <a
-                      tabindex="0"
-                      href="https://github.com/SaulTopete/gta-online-ml-model-analysis"
-                      target="_blank"
-                      class="v-card v-card--hover v-card--link v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-                      <div class="v-card__text">
-                        <h2>Grand Theft Auto Online ML Model Analysis (Python)</h2>
-                        <br />
-                        <p>
-                          Analysis completed in Jupyter Notebook using Python libraries such as Pandas, Matplotlib, and Seaborn for Rockstar's Grand Theft Auto Online with 
-                          data provided by Rockstar Games. The project involved cleaning and analyzing a dataset of player statistics to identify trends and patterns in gameplay using 
-                          machine learning random forest regression models with an 82% accuracy. 
-                          Key findings included correlations between playtime and in-game success, as well as insights into player behavior and preferences. 
-                        </p>
-                      </div>
-                    </a>
-                  </div>
-
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <a
-                      tabindex="0"
-                      href="https://github.com/SaulTopete/pokemon-catcher"
-                      target="_blank"
-                      class="v-card v-card--hover v-card--link v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                      ><div class="v-card__text">
-                        <h2>Pokemon Catcher (Java)</h2>
-                        <br />
-                        <p>
-                          2D randomly generated adventure game developed in Java tasked with picking up items spawned randomly in randomly generated maps.
-                          The game features a player character that can move around the map and interact with objects, such as picking up Pokemon and traversing the environment.
- 
-                        </p>
-                      </div>
-                      </a>
-
-                  </div>
-                  
-                </div>
-              </div>
-            </section>
-
-            <section>
-              <div
-                class="container fill-height"
-                id="skills"
-                style="height: auto; min-height: 100vh"
-              >
-                <div class="row justify-center">
-                  <div class="text-center col-md-10 col-12">
-                    <h1 data-aos="fade-up">Skills</h1>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-
-                      <div class="v-card__text">
-                        <h2>Data Analytics</h2>
-                        <br />
-                        <p>
-                          Microsoft Excel<br/>
-                          Python<br/>
-                          SQL<br/>
-                          A/B Testing<br/>
-                          Exporatory Data Analysis (EDA)<br/>
-                          PowerBI<br/>
-                          Tableau
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-
-                      <div class="v-card__text">
-                        <h2>Data Science</h2>
-                        <br />
-                        <p>
-                          Scikit-learn<br/>
-                          Matplotlib<br/>
-                          Seaborn<br/>
-                          Pandas<br/>
-                          NumPy<br/>
-
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-
-                      <!-- <div class="v-card__text">
-                        <h2>Libraries</h2>
-                        <br />
-                        <p>
-                          Scikit-learn<br/>
-                          Matplotlib<br/>
-                          Seaborn<br/>
-                          Pandas<br/>
-                          NumPy<br/>
-
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    > -->
-
-                      <div class="v-card__text">
-                        <h2>Data Engineering
-                        </h2>
-                        <br />
-                        <p>
-                          Automation Scipting<br/>
-                          ELT/ETL Pipelines<br/>
-                          Apache Airflow<br/>
-                          Apache Spark<br/> 
-                          Docker<br/>
-                          dbt <br/>
-                          Snowflake<br/>
-                          Azure<br/>
-                          PySpark<br/>
-                          Data Governance
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-
-                      <div class="v-card__text">
-
-                        <h2>Software Engineering</h2>
-                        <br />
-                        <p>
-                          Java<br/>
-                          C++<br/>
-                          Git<br/>
-                          Object Oriented Programming (OOP)<br/>
-                          Data Structures and Algorithms (DSA)<br/>
-                          Software Development Life Cycle (SDLC)<br/>
-                          SCRUM<br/>
-                        </p>
-                      </div>
-
-
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section>
-              <div
-                class="container fill-height"
-                id="hobbies"
-                style="height: auto; min-height: 100vh"
-              >
-                <div class="row justify-center">
-                  <div class="text-center col-md-10 col-12">
-                    <h1 data-aos="fade-up">Hobbies</h1>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-                      <div class="v-card__text">
-                        <h2>Running 🏃‍♂️</h2>
-                        <br />
-                        <p>
-                          I've been running since 6th grade and it's been my stress reliever! I've done 3 half marathons and completed the 
-                          2026 LA Marathon with a 3:45 time! I love running with friends and in clubs, but also enjoy running alone to clear my mind. 
-                          My goal by 2028 is to be able to qualify for the Boston Marathon by time! If you have any tips, please let me know!
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-                      <div class="v-card__text">
-                        <h2>Cooking 🥘</h2>
-                        <br />
-                        <p>
-                          I love to cook and bake! I enjoy trying new recipes and experimenting with different ingredients. My favorite cuisines to cook are Italian and Mexican, 
-                          but I'm always open to trying new things. I also enjoy baking desserts, especially cookies and breads and hope to have a little bakery one day! 
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-                      <div class="v-card__text">
-                        <h2>Sports ⚾️</h2>
-                        <br />
-                        <p>
-                          I love to play and watch sports! My favorite sports to play are baseball, but I also enjoy playing tennis when I can. 
-                          My favorite sports to watch are football (pro + college), baseball, and motorsports (F1 & WEC). I love going to games whenever
-                          I have time!
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div
-                      class="v-card v-card--hover v-sheet theme--light"
-                      style="height: 100%"
-                      data-aos="fade-up"
-                    >
-                      <div class="v-card__text">
-                        <h2>College Football</h2>
-                        <br />
-                        <p>
-                          Go Bears!
-                        </p>
-                      </div>
-                    </div>
-                  </div> -->
-
-                </div>
-              </div>
-            </section>
-            <section>
-              <div
-                class="container fill-height"
-                id="contact"
-                style="height: auto; min-height: 100vh"
-              >
-                <div class="row justify-center">
-                  <div class="text-center col-md-10 col-12">
-                    <h1 data-aos="fade-up">Reach out!</h1>
-                  </div>
-                  <div class="text-center col-sm-6 col-md-4 col-12">
-                    <div class="row" data-aos="fade-up">
-                      <div class="text-center col col-12">
-                        <h3>saulftopete2[at]gmail[dot]com</h3>
-                      </div>
-                      <div class="text-center col col-12" data-aos="fade-up">
-
-                        <a
-                          href="https://www.linkedin.com/in/saultopete/"
-                          target="_blank"
-                          class="ma-1 v-btn v-btn--outlined v-btn--rounded theme--light v-size--default"
-                          ><span class="v-btn__content"> LinkedIn </span></a
-                        >
-
-                        <a
-                          href="https://github.com/SaulTopete"
-                          target="_blank"
-                          class="ma-1 v-btn v-btn--outlined v-btn--rounded theme--light v-size--default"
-                          ><span class="v-btn__content"> Github </span></a
-                        >
-
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-          </main>
-          <!-- <footer data-booted="true" class="v-footer v-sheet theme--light">
-            <div class="spacer"></div>
-            <small
-              >Template made with
-              <i
-                aria-hidden="true"
-                class="v-icon notranslate red--text mdi mdi-heart theme--light"
-              ></i>
-              by
-              <a href="https://twitter.com/jrtiquez" target="_blank"
-                >Jofferson R Tiquez</a
-              ></small
-            >
-          </footer> -->
-        </div>
-      </div>
+<main id="top">
+<section class="band about" id="about"><div class="wrap">
+  <div class="portrait c1"><svg id="portrait" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></div>
+  <div>
+    <h2>About me</h2>
+    <p>A data professional with a Bachelor of Arts in Data Science from UC Berkeley, currently earning a Master of Science in Computer Science at Georgia Tech.</p>
+    <p>I work across the full data stack, from data engineering (building pipelines, integrating APIs and modeling data) to data science (forecasting, machine learning and analysis). My experience is in the food and beverage (CPG) industry, where I'm known for pulling clear insight out of complex data quickly and presenting it in a way that helps leaders make decisions. You'll find a selection of my projects below.</p>
+    <div class="cols">
+      <div><h3>What I work with</h3><ul><li><b>Languages</b> · Python, SQL, C++, Java, HTML, CSS</li><li><b>Data and pipelines</b> · Snowflake, Microsoft Azure, Microsoft Fabric, Power Automate, REST APIs</li><li><b>Libraries</b> · pandas, polars, scikit-learn, PyTorch, PySpark</li><li><b>Visualization</b> · Power BI, Tableau, Excel</li><li><b>AI</b> · Claude API, OpenAI API</li><li><b>Tools</b> · Git, Jira, ServiceNow, VS Code, Jupyter Notebook, PyCharm</li></ul></div>
+      <div><h3>Links</h3><ul><li><a href="https://github.com/SaulTopete" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/saultopete/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/vue@2.x/dist/vue.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vuetify@2.x/dist/vuetify.js"></script>
-    <script src="config.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-      var vm = new Vue({
-        el: '#app',
-        vuetify: new Vuetify({
-          theme: {
-            themes: {
-              light: {
-                primary: '#1976D2',
-                secondary: '#424242',
-                accent: '#82B1FF',
-                error: '#FF5252',
-                info: '#2196F3',
-                success: '#4CAF50',
-                warning: '#FFC107',
-              },
-            },
-          },
-        }),
-        data() {
-          return {
-            menu: false,
-            ...window.PorfolioConfig,
-          }
-        },
-        computed: {
-          $isMobile() {
-            return this.$vuetify.breakpoint.smAndDown
-          },
-          sectionHeight() {
-            return { style: 'min-height: 100vh', class: 'fill-height' }
-          },
-          contactLinks() {
-            if (
-              this.contacts &&
-              this.contacts.links &&
-              this.contacts.links.length
-            ) {
-              return this.contacts.links
-            }
-            return []
-          },
-        },
-      })
-      
-      AOS.init({
-        once: true,
-        delay: 0
-      });
-    </script>
-  </body>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="head">
+    <div>
+      <h1>Projects</h1>
+      <p>Projects I've worked on, from machine learning models and data analysis to games built from scratch. Open any card for the full story, the tools behind it and links to the code.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+  </div>
+  <p class="sample">Projects and descriptions come from my public GitHub repositories.</p>
+  <ul class="grid" id="grid"></ul>
+  <p class="empty" id="empty" hidden>No projects in this category yet.</p>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div class="intro">
+    <h2>Contact Me</h2>
+    <p>Have a question, or a role where my experience in data could make a difference? I'd love to hear from you. Send me a message and I'll get back to you soon.</p>
+    <div class="note" id="preview-note"><b>Preview only.</b> This form doesn't send anything yet. Pressing Send checks the fields and shows a confirmation, but no message leaves this page.</div>
+  </div>
+  <form id="form" novalidate>
+    <div class="row">
+      <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+      <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <label for="f-subject">Subject<input id="f-subject" name="subject" placeholder="What's your note about?"></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" required placeholder="A few lines about what you have in mind"></textarea></label>
+    <button class="btn" type="submit">Send</button>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <span>© <span id="yr">2026</span> Saul Topete</span>
+  <span><a href="#about">About</a> · <a href="#work">Work</a> · <a href="#contact">Contact</a></span>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="d-title">
+  <button class="x" id="d-close" aria-label="Close">×</button>
+  <div class="dlg" id="d-card">
+    <div class="frame" id="d-frame"></div>
+    <div class="body">
+      <p class="sample" id="d-kind" style="margin:0;font-weight:600;color:var(--i)"></p>
+      <h2 id="d-title"></h2>
+      <p class="lead" id="d-lead"></p>
+      <p id="d-text"></p>
+      <dl><dt>Year</dt><dd id="d-year"></dd><dt>Result</dt><dd id="d-hi"></dd><dt>Built with</dt><dd><ul class="tools" id="d-tools"></ul></dd><dt>Links</dt><dd id="d-links"></dd></dl>
+      <div class="bar"><button class="ghost" id="d-prev">← Previous</button><button class="ghost" id="d-next">Next →</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+const GH='https://github.com/SaulTopete/';
+const P=[
+ {id:"gta-online-ml-model-analysis",t:"GTA Online playtime model",k:"Machine learning",y:2024,c:"c1",a:"blocks",cap:"A random forest model that finds which player habits lead to longer play sessions in GTA Online.",txt:"Using three months of tracked Grand Theft Auto Online player activity, I built a random forest model to work out which features drive play time, then used it to suggest ways to keep players engaged for longer.",hi:"82% model accuracy",tools:["Python","Random forest","Jupyter"],links:[["Code on GitHub",GH+"gta-online-ml-model-analysis"]]}, 
+ {id:"athletics",t:"Oakland A's player search",k:"Data analysis",y:2024,c:"c3",a:"dots",cap:"Cleaning and filtering the Oakland Athletics dataset to find a specific type of player.",txt:"With the dataset provided by the Oakland A's, I used pandas to load, clean and transform the data: handling missing values, fixing data types and removing irrelevant rows, then filtering on performance metrics to find a particular kind of player.",hi:"A clean, filterable player table built from raw team data",tools:["Python","pandas","Jupyter"],links:[["Code on GitHub",GH+"athletics"]]}, 
+ {id:"yelp-data-analysis",t:"Yelp reviews in MongoDB",k:"Data analysis",y:2023,c:"c6",a:"orbits",cap:"Storing and querying semi-structured Yelp data in MongoDB, including text search for sentiment.",txt:"This project stores the Yelp dataset in MongoDB and works with it through aggregations, text indexes for sentiment analysis, and more complex updates, deletions and lookups.",hi:"Text-indexed sentiment queries over semi-structured data",tools:["MongoDB","NoSQL","Python"],links:[["Code on GitHub",GH+"yelp-data-analysis"]]},
+ {id:"spam-ham-classification",t:"Spam or ham",k:"Machine learning",y:2023,c:"c5",a:"waves",cap:"An email classifier that separates spam from clean messages.",txt:"Built in Python, this model reads a dataset of emails and labels each one as spam or ham (a normal, clean email) using a machine learning classifier.",hi:"86% of emails identified correctly",tools:["Python","Jupyter"],links:[["Code on GitHub",GH+"spam-ham-classification"]]},
+ {id:"pokemon-catcher",t:"Pokemon Catcher",k:"Games",y:2022,c:"c2",a:"tiles",cap:"A 2D adventure game with a randomly generated world to explore and items to collect.",txt:"A 2D game written in Java. Each run builds a new random world, and the player moves through the open areas picking up items that spawn at random spots.",hi:"A fresh, randomly generated world on every play",tools:["Java"],links:[["Code on GitHub",GH+"pokemon-catcher"],["Watch the demo","https://www.youtube.com/watch?v=dcADCdB-Uuo&t=120s"]]},
+ {id:"davey-bird",t:"Davey Bird",k:"Games",y:2022,c:"c4",a:"waves",cap:"My own take on Flappy Bird, with player input and one playable level.",txt:"A C++ game inspired by the mobile hit Flappy Bird. It takes the player's input to fly through one full level.",hi:"A complete, playable level built from scratch",tools:["C++"],links:[["Code on GitHub",GH+"davey-bird"],["Watch the demo","https://youtu.be/Mt8BVnjqabI"]]}, 
+];
+const $=s=>document.querySelector(s);
+const rnd=seed=>{let s=seed%2147483647||7;return()=>(s=s*16807%2147483647)/2147483647};
+const hash=str=>[...str].reduce((h,ch)=>(h*31+ch.charCodeAt(0))>>>0,7);
+const art=(kind,seed,W=400,H=300)=>{
+ const r=rnd(seed),I='var(--i)';let g='';
+ if(kind==='orbits'){const cx=W*.42,cy=H*.55;for(let i=1;i<=11;i++){const rr=i*24;g+=`<circle cx="${cx+i*4}" cy="${cy-i*2}" r="${rr}" fill="none" stroke="${I}" stroke-width="${i%3?1.4:3}" opacity="${1-i*.05}"/>`}g+=`<circle cx="${cx+60}" cy="${cy-70}" r="16" fill="${I}"/>`}
+ if(kind==='waves'){for(let i=0;i<16;i++){const y=40+i*17,a=10+r()*14,f=.012+r()*.01;let d=`M-10 ${y}`;for(let x=0;x<=W+20;x+=10)d+=` L${x} ${(y+Math.sin(x*f+i*.6)*a).toFixed(1)}`;g+=`<path d="${d}" fill="none" stroke="${I}" stroke-width="${i===9?3.5:1.4}"/>`}}
+ if(kind==='blocks'){let x=24;while(x<W-30){const w=18+r()*30,h=40+r()*(H-90);g+=`<rect x="${x.toFixed(1)}" y="${(H-30-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${I}" opacity="${(.35+r()*.65).toFixed(2)}"/>`;x+=w+8}g+=`<line x1="16" x2="${W-16}" y1="${H-30}" y2="${H-30}" stroke="${I}" stroke-width="2"/>`}
+ if(kind==='rays'){const ox=W*.82,oy=H*.88;for(let i=0;i<26;i++){const a=Math.PI+i*(Math.PI/2)/25;g+=`<line x1="${ox}" y1="${oy}" x2="${(ox+Math.cos(a)*520).toFixed(1)}" y2="${(oy+Math.sin(a)*520).toFixed(1)}" stroke="${I}" stroke-width="${i%5?1.2:4}"/>`}g+=`<circle cx="${ox}" cy="${oy}" r="46" fill="${I}"/>`}
+ if(kind==='tiles'){const s=40;for(let y=0;y<H+s;y+=s)for(let x=0;x<W+s;x+=s){const f=r()>.5;g+=f?`<path d="M${x} ${y+s/2}A${s/2} ${s/2} 0 0 0 ${x+s/2} ${y}M${x+s/2} ${y+s}A${s/2} ${s/2} 0 0 1 ${x+s} ${y+s/2}" fill="none" stroke="${I}" stroke-width="3"/>`:`<path d="M${x+s/2} ${y}A${s/2} ${s/2} 0 0 0 ${x+s} ${y+s/2}M${x} ${y+s/2}A${s/2} ${s/2} 0 0 1 ${x+s/2} ${y+s}" fill="none" stroke="${I}" stroke-width="3"/>`}}
+ if(kind==='dots'){const s=20,cx=W*.6,cy=H*.4;for(let y=s/2;y<H;y+=s)for(let x=s/2;x<W;x+=s){const d=Math.hypot(x-cx,y-cy),rad=Math.max(0,7.5-d/26);if(rad>.4)g+=`<circle cx="${x}" cy="${y}" r="${rad.toFixed(2)}" fill="${I}"/>`}}
+ if(kind==='portrait'){for(let i=0;i<34;i++){const y=30+i*14;g+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="${I}" stroke-width="1" opacity=".35"/>`}g+=`<circle cx="${W/2}" cy="${H*.38}" r="72" fill="${I}"/><path d="M${W/2-150} ${H} C${W/2-140} ${H*.66} ${W/2+140} ${H*.66} ${W/2+150} ${H}Z" fill="${I}"/>`}
+ return g;
+};
+const svg=(p,cls='')=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art(p.a,hash(p.id))}</svg>`;
+const kinds=['All',...new Set(P.map(p=>p.k))];
+let filter='All',cur=0;
+const filters=$('#filters'),grid=$('#grid');
+filters.innerHTML=kinds.map(k=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${k===filter}">${k}</button>`).join('');
+grid.innerHTML=P.map((p,i)=>`<li class="${p.c}" data-k="${p.k}"><button class="card" type="button" data-i="${i}" aria-label="Open ${p.t}"><div class="frame">${svg(p)}</div><div class="label"><h3>${p.t}</h3><span class="yr">${p.y}</span><p>${p.cap}</p><span class="hi">${p.hi}</span><span class="tools">${p.tools.map(t=>`<span>${t}</span>`).join('')}</span><span class="kind">${p.k}</span></div></button></li>`).join('');
+$('#portrait').innerHTML=art('portrait',3,400,500);
+const applyFilter=()=>{let n=0;for(const li of grid.children){const show=filter==='All'||li.dataset.k===filter;li.hidden=!show;if(show)n++}for(const b of filters.children)b.setAttribute('aria-pressed',b.dataset.k===filter);$('#empty').hidden=n>0};
+filters.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=(b.dataset.k===filter&&filter!=='All')?'All':b.dataset.k;applyFilter()});
+const dlg=$('#dlg');
+const visible=()=>P.map((p,i)=>i).filter(i=>filter==='All'||P[i].k===filter);
+const show=i=>{cur=i;const p=P[i];$('#d-card').className='dlg '+p.c;$('#d-frame').innerHTML=svg(p);$('#d-kind').textContent=p.k;$('#d-title').textContent=p.t;$('#d-lead').textContent=p.cap;$('#d-text').textContent=p.txt;$('#d-year').textContent=p.y;$('#d-hi').textContent=p.hi;$('#d-links').innerHTML=p.links.map(([l,u])=>`<a href="${u.replace(/&/g,'&amp;')}" target="_blank" rel="noopener">${l}</a>`).join('');$('#d-tools').innerHTML=p.tools.map(t=>`<li>${t}</li>`).join('')};
+const open=i=>{show(i);if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}};
+const step=d=>{const v=visible(),k=v.indexOf(cur);show(v[(k+d+v.length)%v.length])};
+grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
+$('#d-close').addEventListener('click',()=>dlg.close());
+$('#d-prev').addEventListener('click',()=>step(-1));
+$('#d-next').addEventListener('click',()=>step(1));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+const form=$('#form'),st=$('#status');
+const FORMSPREE_ID='';
+if(FORMSPREE_ID)$('#preview-note').hidden=true;
+$('#yr').textContent=new Date().getFullYear();
+form.addEventListener('submit',async e=>{e.preventDefault();const name=$('#f-name').value.trim(),em=$('#f-email').value.trim(),msg=$('#f-msg').value.trim();const miss=[];if(!name)miss.push('your name');if(!/^\S+@\S+\.\S+$/.test(em))miss.push('a valid email');if(!msg)miss.push('a message');if(miss.length){st.className='status err';st.textContent='Please add '+miss.join(', ')+'.';return}
+ if(!FORMSPREE_ID){st.className='status ok';st.textContent='Thanks, '+name+'. This is a preview, so nothing was sent.';form.reset();return}
+ const btn=form.querySelector('button[type=submit]');btn.disabled=true;st.className='status';st.textContent='Sending…';
+ try{const r=await fetch('https://formspree.io/f/'+FORMSPREE_ID,{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});if(!r.ok)throw new Error(r.status);st.className='status ok';st.textContent='Thanks, '+name+'. Your message was sent and I\'ll get back to you soon.';form.reset()}
+ catch(err){st.className='status err';st.textContent='Sorry, the message could not be sent. Please try again, or reach me on LinkedIn.'}
+ finally{btn.disabled=false}});
+}
+</script>
+</body>
 </html>
