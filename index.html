@@ -242,7 +242,7 @@ $('#d-next').addEventListener('click',()=>step(1));
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
 const form=$('#form'),st=$('#status');
-const FORMSPREE_ID='';
+const FORMSPREE_ID='moewdnez';
 if(FORMSPREE_ID)$('#preview-note').hidden=true;
 $('#yr').textContent=new Date().getFullYear();
 form.addEventListener('submit',async e=>{e.preventDefault();const name=$('#f-name').value.trim(),em=$('#f-email').value.trim(),msg=$('#f-msg').value.trim();const miss=[];if(!name)miss.push('your name');if(!/^\S+@\S+\.\S+$/.test(em))miss.push('a valid email');if(!msg)miss.push('a message');if(miss.length){st.className='status err';st.textContent='Please add '+miss.join(', ')+'.';return}
