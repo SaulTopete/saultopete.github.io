@@ -71,8 +71,9 @@ nav ul a:hover{color:var(--ink);background:var(--soft)}
 .card[hidden]{display:none}
 .empty{color:var(--mut)}
 .about{background:var(--soft);border-block:1px solid var(--line)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
-.portrait{aspect-ratio:4/5;border-radius:4px;overflow:hidden;position:relative;background:var(--f)}
+.about .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.portrait{width:clamp(160px,18vw,220px);aspect-ratio:1;border-radius:6px;overflow:hidden;background:var(--f)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover}
 .portrait svg{position:absolute;inset:0;width:100%;height:100%}
 .portrait span{position:absolute;left:14px;bottom:12px;font-size:13px;color:var(--ink);background:var(--bg);padding:4px 10px;border-radius:999px}
 .about h2,.contact h2{font-size:clamp(30px,3.6vw,42px)}
@@ -120,7 +121,7 @@ dd a{display:inline-block;margin-right:14px;color:var(--acc);font-weight:500}
 .x{position:absolute;top:12px;left:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.head{grid-template-columns:1fr}.filters{justify-content:flex-start}}
 @media(max-width:760px){.dlg{grid-template-columns:1fr}.dlg .frame{aspect-ratio:16/10;min-height:0}.dlg .body{max-height:none}dialog{overflow:auto}}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.about .wrap,.contact .wrap{grid-template-columns:1fr}.portrait{aspect-ratio:16/10}.row{grid-template-columns:1fr}.cols{grid-template-columns:1fr}nav ul a{padding:10px 8px}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.about .wrap,.contact .wrap{grid-template-columns:1fr}.row{grid-template-columns:1fr}.cols{grid-template-columns:1fr}nav ul a{padding:10px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frame svg{transition:none}.card:hover .frame svg{transform:none}}
 </style>
 </head>
@@ -132,7 +133,7 @@ dd a{display:inline-block;margin-right:14px;color:var(--acc);font-weight:500}
 
 <main id="top">
 <section class="band about" id="about"><div class="wrap">
-  <div class="portrait c1"><svg id="portrait" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg></div>
+  <div class="portrait c1"><img src="profile.jpg" alt="Portrait of Saul Topete" width="220" height="220"></div>
   <div>
     <h2>About me</h2>
     <p>A data professional with a Bachelor of Arts in Data Science from UC Berkeley, currently earning a Master of Science in Computer Science at Georgia Tech.</p>
@@ -227,7 +228,7 @@ let filter='All',cur=0;
 const filters=$('#filters'),grid=$('#grid');
 filters.innerHTML=kinds.map(k=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${k===filter}">${k}</button>`).join('');
 grid.innerHTML=P.map((p,i)=>`<li class="${p.c}" data-k="${p.k}"><button class="card" type="button" data-i="${i}" aria-label="Open ${p.t}"><div class="frame">${svg(p)}</div><div class="label"><h3>${p.t}</h3><span class="yr">${p.y}</span><p>${p.cap}</p><span class="hi">${p.hi}</span><span class="tools">${p.tools.map(t=>`<span>${t}</span>`).join('')}</span><span class="kind">${p.k}</span></div></button></li>`).join('');
-$('#portrait').innerHTML=art('portrait',3,400,500);
+
 const applyFilter=()=>{let n=0;for(const li of grid.children){const show=filter==='All'||li.dataset.k===filter;li.hidden=!show;if(show)n++}for(const b of filters.children)b.setAttribute('aria-pressed',b.dataset.k===filter);$('#empty').hidden=n>0};
 filters.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=(b.dataset.k===filter&&filter!=='All')?'All':b.dataset.k;applyFilter()});
 const dlg=$('#dlg');
